@@ -1,0 +1,44 @@
+Each law has a defined URL with an ID. For example:  
+http://www.japaneselawtranslation.go.jp/law/detail/?id=2979&vm=04&re=01&new=1
+
+|Key   | Description       |
+|------|-------------------|
+|id    |int                |
+|vm    |version?           |
+|re    |revision?          |
+|new   |retrieve newest?   |
+
+
+@klosk notes that the IDs start from 5
+
+This is a direct download link:  
+http://www.japaneselawtranslation.go.jp/law/detail_download/?ff=06&id=2979&x=30&y=12
+
+|Key   | Description                               |
+|------|-------------------------------------------|
+|ff    |[file format (defined below)](#file-formats). requires int  |
+|id    |id of law                                  |
+|x     |unknown. Any value works                   |
+|y     |unknown. Any value works                   |
+
+### File Formats
+
+| Val | Type        |
+|-----|-------------|
+|01   |Japanese XML |
+|06   |English XML  |
+|02   |Japanese TXT (SHIFT JIS) |
+|03   |Japanese TXT (UTF-8) |
+|04   |Japanese PDF |
+|05   |Japanese DOC |
+|06   |English XML  |
+|07   |English TXT (SHIFT JIS) |
+|08   |English TXT  (UTF-8) |
+|09   |English PDF  |
+|10   |English DOC  |
+|12   |Alternating Japanese-English TXT (SHIFT JIS  |
+|13   |Alternating Japanese-English TXT (UTF-8) |
+|14   |Alternating Japanese-English PDF  |
+|15   |Alternating Japanese-English DOC  |
+
+
