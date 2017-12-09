@@ -42,3 +42,9 @@ http://www.japaneselawtranslation.go.jp/law/detail_download/?ff=06&id=2979&x=30&
 |15   |Alternating Japanese-English DOC  |
 
 
+## Licensing
+
+According to the [Terms of Use](http://www.japaneselawtranslation.go.jp/index/terms_of_use/) we can copy, modify and transmit to the public freely the content published.
+> 5) Other  
+> c. These Terms of Use are interchangeable with the conditions for permissible copyright use under Creative Commons License: Attribution 4.0 International ("CC BY 4.0"). This means that Site Content to which these Terms of Use apply may also be used in accordance with CC BY 4.0.
+
