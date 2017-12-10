@@ -47,19 +47,18 @@ http://www.japaneselawtranslation.go.jp/law/detail_download/?ff=06&id=2979&x=30&
 XML Download headers:
 ```
 {
-'Date': 'Sun, 10 Dec 2017 02:39:22 GMT',
-'Set-Cookie': 'CAKEPHP=XXXXXXXXXXXX; expires=Sun, 17 Dec 2017 02:01:22 GMT; path=/',
-'P3P': 'CP="NOI ADM DEV PSAi COM NAV OUR OTRo STP IND DEM"',
-'pragma': 'cache',
-'cache-control': 'public,
-must-revalidate, max-age=0',
-'accept-ranges': 'bytes',
-'x-sent-by': 'PEAR::HTTP::Download',
-'content-disposition': 'attachment; filename="s22Aa000490101ja1.0_h16A147.xml"',
-'content-length': '156112',
-'Keep-Alive': 'timeout=5, max=100',
-'Connection': 'Keep-Alive',
-'Content-Type': 'application/x-octetstream'
+    'Date': 'Sun, 10 Dec 2017 02:39:22 GMT',
+    'Set-Cookie': 'CAKEPHP=XXXXXXXXXXXX; expires=Sun, 17 Dec 2017 02:01:22 GMT; path=/',
+    'P3P': 'CP="NOI ADM DEV PSAi COM NAV OUR OTRo STP IND DEM"',
+    'pragma': 'cache',
+    'cache-control': 'public, must-revalidate, max-age=0',
+    'accept-ranges': 'bytes',
+    'x-sent-by': 'PEAR::HTTP::Download',
+    'content-disposition': 'attachment; filename="s22Aa000490101ja1.0_h16A147.xml"',
+    'content-length': '156112',
+    'Keep-Alive': 'timeout=5, max=100',
+    'Connection': 'Keep-Alive',
+    'Content-Type': 'application/x-octetstream'
 }
 ```
 
